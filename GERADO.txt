@@ -1,4 +1,4 @@
-# GENERATED pelo sdd-open v2.29.0 (commit 1fd9bb1bdaca) com scripts/gerar-starter.py — não edite aqui.
+# GENERATED pelo sdd-open v2.30.0 (commit a2923d43d17f) com scripts/gerar-starter.py — não edite aqui.
 2ea343c763d7df2ea9cd2f5e594276cadd4c1e87ad4c8bd625973f3c39081211  .gitattributes
 2daedd6577388ac28b837629fc119d8092276f6f97093ce95eb745073e167c7c  .github/workflows/auto-release.yml
 78ad7cc8d954748ec624aef164a7b190275b3fb010d91d954b9f405fffff27e8  .github/workflows/ci.yml
@@ -29,7 +29,7 @@ ef5ebdd893bfc6b00cb9ae7768c9f673ff1fd0b5fc99da3ef5615cdf853013f5  skills/sdd-des
 876264f947423b0949f6e04a264e523510359f35602512e6fc4bfa34f6542c87  skills/sdd-handoff/GERADO.txt
 ff9c3f5fd81b32b0d61b0a09d999b50798b4e3c7f6b82af9c71961994e853328  skills/sdd-higiene-dado/GERADO.txt
 88c8cb93e2cc578d5cc2dc4fb948e31e575192e287b36ccf77e7827838c77216  skills/sdd-iniciar-repo/GERADO.txt
-516be588f35f93646edbbb2e21d2f2ce5f8b6e3b50ef674bf618aaa1ca60b670  skills/sdd-kb/GERADO.txt
+511f85601374a4b8aac7e7a6696cff76e7b99966e8174e894cf89cfab75a9b1e  skills/sdd-kb/GERADO.txt
 617b1222cf8a275f84a5cb98b8e45f3c3273610058ff52f80102430365015b85  skills/sdd-loop-builder/GERADO.txt
 1c6d8a7680cd577b336ad7185f5ad2fbb1df586e5d86f89b41d2e847a346fe7a  skills/sdd-new-session/GERADO.txt
 e56ea338ea2278566c15225a87271115272c705c41c10e5ad19cec6e13bd98f3  skills/sdd-prompt-builder/GERADO.txt
@@ -74,4 +74,4 @@ d7a4b77fafeebfa11cfcc69a795830c57edebaeace987f1ec2940b246b12fb76  tests/fixtures
 c6e16d436d2cb03b7e1753f58c6d85040860e9ac16f58e56cbcb0c92316dc216  tests/fixtures/kb_good_codigo/kb_good_codigo/index.md
 c6890329b5bde23dfbc719b09cdb5671f7fe9d35975689237c964ed9a14007dc  tests/fixtures/kb_good_codigo/kb_good_codigo/patterns/conferir-antes-de-fechar.md
 c9421a3d9db7ca2560a8db0971b7131882f1bc14827742a3966d6fbf11c95c8c  tests/fixtures/kb_good_codigo/kb_good_codigo/quick-reference.md
-0d940ef50e3aae2970bae2f07b96eae90576a27087d6c500c0a097c7ed0507d6  tests/test_sdd_kb_normativo.py
+b1f9b1bfadb1b03b2e9b85e143f10ad2ecc5f623cf0a8719e33da069365021f6  tests/test_sdd_kb_normativo.py
