@@ -1,4 +1,4 @@
-# GENERATED pelo sdd-open v2.45.1 (commit 8c2e8873866a) com scripts/gerar-starter.py — não edite aqui.
+# GENERATED pelo sdd-open v2.45.2 (commit 92e96ff25085) com scripts/gerar-starter.py — não edite aqui.
 2ea343c763d7df2ea9cd2f5e594276cadd4c1e87ad4c8bd625973f3c39081211  .gitattributes
 2daedd6577388ac28b837629fc119d8092276f6f97093ce95eb745073e167c7c  .github/workflows/auto-release.yml
 78ad7cc8d954748ec624aef164a7b190275b3fb010d91d954b9f405fffff27e8  .github/workflows/ci.yml
@@ -29,7 +29,7 @@ a1138713eaa0d9fc99eb48c81f5221292addd06c18108e48e323251612ca51f6  skills/sdd-def
 31742345dc7cc1549f9b70126a7ff446e84235053b39b05bf703f5723b89b538  skills/sdd-handoff/GERADO.txt
 ff9c3f5fd81b32b0d61b0a09d999b50798b4e3c7f6b82af9c71961994e853328  skills/sdd-higiene-dado/GERADO.txt
 88c8cb93e2cc578d5cc2dc4fb948e31e575192e287b36ccf77e7827838c77216  skills/sdd-iniciar-repo/GERADO.txt
-2cd9918c8fa483239f7e3d61faf72e9e17f8143d616ae40f8798f9411b7232b6  skills/sdd-investigar/GERADO.txt
+75e81457bd734ccc44d2f3a87b135db2e5b26e01e692d59154bf7e86133e3d3d  skills/sdd-investigar/GERADO.txt
 c2733d2dbaa0cab4cd5ec97a431bb8d8129cf3e5fcef7fa0dd53bf0a9ac156e8  skills/sdd-kb/GERADO.txt
 aba35a87faac8153864bf165aa334a9a92540e26904be73c81b1d05154be63eb  skills/sdd-loop-builder/GERADO.txt
 78ee36efdace3e6ec569c02237001d95c08171d35ef16f954c62b0b4807fa170  skills/sdd-new-session/GERADO.txt
