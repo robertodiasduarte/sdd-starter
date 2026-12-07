@@ -1,0 +1,8 @@
+# GENERATED pelo sdd-open com scripts/gerar-starter.py — não edite aqui: edite no sdd-open e gere de novo.
+f7bcbba006a8fdf5b33e69f04c87d9363359a52a6fcbeeb73d629071eade048b  SKILL.md
+0ae2a4ca367da81e533fe1072497032633feb0e808bf8be787108cf9ac3f8e83  agents/openai.yaml
+09221bffb93b01837afc42c05f65f6755428c8e2328ca3b8caab6086f6c9d174  assets/INVESTIGACAO_TEMPLATE.md
+64fb8fe3555120d1ff0c4944d3f0589380aae9919e4bbd0449f5c0c87374352d  evals/cases.json
+840bd0dc39391e089de589adbb86665c8b53a46e14f1a9e23a0f90b9c52ab010  references/PERGUNTA_DECISAO.md
+9deb5b3d701a3f97bda1558832501da380e700b38065fccf7962eb0784c5f3ff  references/como-falar.md
+7201b9b8cc41fcc55c28d2d1b7bc0e458c6a2b359139864a349194f68d3cf3e5  scripts/investigacao_lint.py

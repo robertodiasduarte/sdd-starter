@@ -828,6 +828,8 @@ if [ -f "${DIR_SKILL}/scripts/duplicadas.sh" ]; then
   dup_diagnostico add_arrumar_dup "${CMD_CHECAR} --duplicadas"
 fi
 
+# (No starter não há o auditor de skills de terceiros: o aviso é só do SDD Open.)
+
 # (No starter não há revisão adversarial: o aviso dos revisores é só do SDD Open.)
 
 # ── resumo ───────────────────────────────────────────────────────────────────

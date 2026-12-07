@@ -1,7 +1,7 @@
 # GENERATED pelo sdd-open com scripts/gerar-starter.py — não edite aqui: edite no sdd-open e gere de novo.
-f0b22c7675d87376f906c01dcc9a521fff3a424a97b2563872232fe4de70b0fc  SKILL.md
+cd95b45d11ee7d5ba89902a7d472945f1f48f3d3429484745028e4a07c23fd80  SKILL.md
 c418947a9c6c8c2df556303f065ca3e8a74e00b76e32514a376f2f5025d4bff0  agents/openai.yaml
 840bd0dc39391e089de589adbb86665c8b53a46e14f1a9e23a0f90b9c52ab010  references/PERGUNTA_DECISAO.md
 75e91ca4ac5e3d081e3b1747dbcbad5fdda0acd7471e5de5cb96c545deeeeed9  references/como-falar.md
 d9b5de607617174047bde92d655414e87a968534893cb24c5fa9e99054da72d3  references/exemplo-loop-spec.md
-0fec066334d547239b1fd1bf6ea419341b3f3e2ae1b62f684e39ad07be96f90f  references/loop-spec-rules.md
+9956a4d204fe7e4cae3c6101e44fa587b064170b5683572407dacb02d4450f90  references/loop-spec-rules.md

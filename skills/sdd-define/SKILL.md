@@ -5,8 +5,8 @@ compatibility: "Funciona na web (claude.ai, ChatGPT), onde o documento sai no ch
 license: MIT
 metadata:
   author: Roberto Dias Duarte
-  version: "2.9.2"
-  updated: "2026-11"
+  version: "2.11.1"
+  updated: "2026-12"
   source: "https://github.com/robertodiasduarte/sdd-starter/releases/latest"
   fase: "1"
 ---
@@ -16,7 +16,7 @@ aqui: edite no sdd-open e gere de novo; o check-gerado.py do starter recusa a mu
 # SDD Define
 
 Na primeira resposta desta skill, informe a versão numa linha, uma vez só:
-`sdd-define v2.9.2 · SDD Starter · nov/2026`
+`sdd-define v2.11.1 · SDD Starter · dez/2026`
 
 ## Quick start
 
@@ -46,6 +46,8 @@ Usar quando:
 - for necessário formalizar critérios de sucesso, acceptance tests, escopo e Verify Gate.
 
 O app trata dinheiro, tributo ou dado pessoal? Depois deste DEFINE e antes do Design, rode a skill complementar `sdd-governanca`: ela recomenda os requisitos de governança que faltam, e a decisão de cada um é sua.
+
+O app tem login, rota pública, dado de terceiros, envio de arquivo ou banco? Rode também a skill `sdd-seguranca` (modo Define) sobre este DEFINE e grave, na sessão `### Segurança` de `## Clarifications`, a linha `- [x] (segurança) gatilhos: <lista>` com os gatilhos achados, separados por vírgula e escritos como no catálogo: `login`, `rota-publica`, `dado-de-terceiros`, `upload`, `ia` ou `banco` (minúsculas, sem acento, com hífen). A publicação a lê para saber se os achados do app publicado são desta frente.
 
 Não usar quando:
 - o usuário ainda estiver explorando o problema, público ou direção da solução; nesse caso, executar primeiro o SDD Brainstorm by RDD;
@@ -126,6 +128,11 @@ Extrair:
 - TBDs, limitações e perguntas pendentes.
 
 Tratar decisões validadas no Brainstorm como contexto pré-validado. Não reabrir perguntas de descoberta sem motivo concreto.
+
+**Algo que já existe vai mudar?** Com um `INVESTIGACAO_{F}.md` (skill `sdd-investigar`), leia-o e cite os `I-nn`. Sem
+ele: pista clara de que a entrada altera um comportamento que já existe ⇒ recomende `/sdd-investigar` numa linha, com a
+opção de pular; na dúvida, pergunte uma vez "Isso muda algo que já funciona hoje?"; ideia nova ⇒ nada. Registre no
+Technical Context a linha `Investigação` (o documento, `N.A. — <motivo>` ou `pulada — <motivo>`); ela nunca trava.
 
 ### 2. Criar o rascunho a partir do asset
 

@@ -5,8 +5,8 @@ compatibility: "Funciona na web (claude.ai, ChatGPT), onde o documento sai no ch
 license: MIT
 metadata:
   author: Roberto Dias Duarte
-  version: "2.12.0"
-  updated: "2026-11"
+  version: "2.13.0"
+  updated: "2026-12"
   source: "https://github.com/robertodiasduarte/sdd-starter/releases/latest"
   fase: "2"
 ---
@@ -16,7 +16,7 @@ aqui: edite no sdd-open e gere de novo; o check-gerado.py do starter recusa a mu
 # SDD Design
 
 Na primeira resposta desta skill, informe a versão numa linha, uma vez só:
-`sdd-design v2.12.0 · SDD Starter · nov/2026`
+`sdd-design v2.13.0 · SDD Starter · dez/2026`
 
 ## Quick start
 
@@ -286,7 +286,8 @@ Se `LLM Prompts: false`:
 Se `LLM Prompts: true`:
 - criar `## LLM Prompts` entre Code Patterns e Data Flow;
 - inventariar todo prompt/runtime LLM planejado;
-- classificar cada item como `one-shot` ou `loop`;
+- ferramenta que a IA chama é uma linha `tool` do inventário, com contrato (ver references/llm-prompts.md);
+- classificar cada item como `one-shot`, `loop` ou `tool`;
 - definir contrato por prompt;
 - cruzar o inventário com File Manifest e serviços que chamam LLM;
 - não gerar o prompt final nesta fase.

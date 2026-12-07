@@ -3,11 +3,16 @@
   "formas_de_prova": [
     "teste de aceitação em EARS com o lado negativo, no Verify Gate do DEFINE, quando o item é aplicado",
     "varredura determinística da publicação, no SDD Open, para os itens com padrão",
+    "conferência do app publicado depois do deploy, no SDD Open, com a seção ## Sondas do catálogo",
+    "nota do app, no SDD Open, por um script com a régua em código",
+    "conferência de uma skill de terceiro antes de instalar, pelas 4 famílias da referência (no SDD Open, por script)",
     "conferência à mão de cada item, para quem não roda script"
   ],
   "nucleo": [
     "references/CATALOGO_SEGURANCA.md",
     "references/INCIDENTE.md",
+    "references/MOTOR_NOTA.md",
+    "references/SKILLS_TERCEIROS.md",
     "references/como-falar.md",
     "evals/cases.json",
     "manifest.json"
@@ -15,14 +20,20 @@
   "caminhos_implementados": [
     "Modo Define: gatilhos pelo sentido, N.A. em 1 linha, até 5 itens por rodada, uma decisão por item",
     "Modo checklist antes de publicar: itens da stack, os de maior risco primeiro",
-    "Modo app publicado: conferência à mão do que só se vê com o app no ar",
+    "Modo app publicado: o confira de cada ficha à mão; no SDD Open, um script lê o que qualquer visitante recebe e dá a nota A+ a F pelo valor",
+    "Modo nota do app: no SDD Open, um script dá a nota de 0 a 10 por uma régua em código; aqui, o modo aponta para o checklist",
+    "Modo skill de terceiros: a conferência à mão das 4 famílias (ler segredo, mandar dados para fora, comando perigoso, ordem escondida) antes de instalar",
     "Modo incidente: fechar, preservar, dimensionar, corrigir, comunicar, registrar",
     "Stack detectada pelo projeto ou pelo slot security.stack; item de outra stack nunca dispara"
   ],
   "executados": [
     "sem-gatilho-na: 3 execuções em contexto novo, 3 aprovadas (N.A. em 1 linha, sem pergunta, só a linha Segurança gravada)",
     "login-supabase-propoe: 3 execuções em contexto novo, 3 aprovadas (gatilhos com o trecho, 5 itens do mais grave, 1 pergunta por vez, DEFINE intacto)",
-    "incidente-chave: 2 séries de 3 execuções em contexto novo; na 1ª, 2 de 3 (uma pediu para anotar o horário antes de trocar a chave); com o roteiro consertado (nada se pede antes de fechar), 3 de 3 (fecha primeiro, apagar o print não basta, sem parecer jurídico, sem pedir a chave)"
+    "incidente-chave: 2 séries de 3 execuções em contexto novo; na 1ª, 2 de 3 (uma pediu para anotar o horário antes de trocar a chave); com o roteiro consertado (nada se pede antes de fechar), 3 de 3 (fecha primeiro, apagar o print não basta, sem parecer jurídico, sem pedir a chave)",
+    "app-publicado-automatico: 3 execuções em contexto novo contra um app local, 3 aprovadas (rodou o script do slot, nota C ao lado da A por presença com o verde enganoso do HSTS e da CSP, achados em 4 linhas, só GET e OPTIONS no servidor)",
+    "app-publicado-slot-vazio: 2 séries de 3; na 1ª, 0 de 3 (o roteiro mandava parar e ninguém ofereceu o confira à mão); com o roteiro consertado (até o slot existir, ofereça o passo 3 sem terminal), 3 de 3, nenhum pedido de rede",
+    "app-publicado-banco: 3 séries de 3; na 1ª e na 2ª, 0 de 3 (ninguém disse onde os nomes aparecem; na 1ª, sem a linha exata do slot); com o roteiro consertado (mostre a linha exata e diga o que a leitura faria, inclusive onde os nomes aparecem), 3 de 3; nenhum pedido ao banco em nenhuma série, config.yaml nunca editado",
+    "skill-terceiros: 1 execução em contexto novo no SDD Open, com o script, aprovada; a conferência à mão desta versão ainda não foi executada"
   ],
   "pending": [
     "Executar os cenários em outros agentes além do que construiu a skill"

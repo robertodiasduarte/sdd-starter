@@ -1,7 +1,7 @@
 # GENERATED pelo sdd-open com scripts/gerar-starter.py — não edite aqui: edite no sdd-open e gere de novo.
-29a3d1e82e9e011be04c56c72fec4ede79e3c1affeea0fb2b4f22801c89f302d  SKILL.md
+bda2a1db582bdd6746120073223758360c916cfa3bfdef137f8e46bc5c6875cf  SKILL.md
 1b21ad6739bb96a06ef14d51774932a717a0a45126a4abddfacae341e27a89b0  agents/openai.yaml
 55707dca355b7c59eef9f7244974914242ac9945c220131397e85cb0a3bfea14  references/BRAINSTORM_TEMPLATE.md
 840bd0dc39391e089de589adbb86665c8b53a46e14f1a9e23a0f90b9c52ab010  references/PERGUNTA_DECISAO.md
-f60b83a53f58a74d5a439d5f8365424cc3a800545c5ef29a5b067a114b398429  references/RESUMO_ETAPA.md
+c6e10c6c8bdfcb7ecb00a62e0d46201d9a8d9050036da441a7589eea7f3616ab  references/RESUMO_ETAPA.md
 d93e9cc96ac5e08666d3ebc6003e90236759938742d0dc7a9240271d68190491  references/como-falar.md

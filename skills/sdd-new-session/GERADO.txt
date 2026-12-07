@@ -1,7 +1,7 @@
 # GENERATED pelo sdd-open com scripts/gerar-starter.py — não edite aqui: edite no sdd-open e gere de novo.
-7a1b78b4a66a242f7732d859899f7736e8a33004692196e2dcd667477a95623e  SKILL.md
+c5cc02de6e013c01cc8b412d7ccbd587ee2898d5110ec7fdc341ff29c79c5745  SKILL.md
 1b39950ab4677a76cc4404d2412c987c4045af78cc26254ab883e6e513c9083d  agents/openai.yaml
 840bd0dc39391e089de589adbb86665c8b53a46e14f1a9e23a0f90b9c52ab010  references/PERGUNTA_DECISAO.md
-f60b83a53f58a74d5a439d5f8365424cc3a800545c5ef29a5b067a114b398429  references/RESUMO_ETAPA.md
+c6e10c6c8bdfcb7ecb00a62e0d46201d9a8d9050036da441a7589eea7f3616ab  references/RESUMO_ETAPA.md
 a9478e88debd3df0b9787b67f50caab87c241aa3bd2568aedf00f69a10c5af7a  references/como-falar.md
-621b19708464ceff11d187fd579c80e27d6ca96a6c24ff2d8d8a3a6cbeea6759  scripts/copiar-docs.sh
+bcea012c30dbf257029242627432c37dd0587ffa0200eb91f7c457b7a8e22346  scripts/copiar-docs.sh

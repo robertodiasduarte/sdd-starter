@@ -5,8 +5,8 @@ compatibility: "Funciona em qualquer agente, inclusive na web sem terminal: cada
 license: MIT
 metadata:
   author: Roberto Dias Duarte
-  version: "1.0.1"
-  updated: "2026-11"
+  version: "1.0.2"
+  updated: "2026-12"
   source: "https://github.com/robertodiasduarte/sdd-starter/releases/latest"
   fase: "Desempenho"
 ---
@@ -16,7 +16,7 @@ aqui: edite no sdd-open e gere de novo; o check-gerado.py do starter recusa a mu
 # sdd-desempenho-banco — desempenho do banco, da ideia ao app no ar
 
 Na primeira resposta desta skill, informe a versão numa linha, uma vez só, antes do Status:
-`sdd-desempenho-banco v1.0.1 · SDD Starter · nov/2026`
+`sdd-desempenho-banco v1.0.2 · SDD Starter · dez/2026`
 
 A IA escreve a migration e a consulta que funcionam com 50 linhas e ficam lentas com 500 mil. Esta skill lembra o
 índice, a política e a paginação na fase em que eles custam menos: pergunta o volume no Define, decide no Design,

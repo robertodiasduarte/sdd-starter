@@ -12,8 +12,8 @@ compatibility: Requer git >= 2.20 e um agente com acesso ao terminal (bash, zsh 
 license: MIT
 metadata:
   author: Roberto Dias Duarte
-  version: "1.8.0"
-  updated: "2026-11"
+  version: "1.15.0"
+  updated: "2026-12"
   source: "https://github.com/robertodiasduarte/sdd-starter/releases/latest"
   fase: "0"
 ---
@@ -23,7 +23,7 @@ aqui: edite no sdd-open e gere de novo; o check-gerado.py do starter recusa a mu
 # sdd-new-session — abrir uma frente
 
 Na primeira resposta desta skill, informe a versão numa linha, uma vez só, antes do Status:
-`sdd-new-session v1.8.0 · SDD Starter · nov/2026`
+`sdd-new-session v1.15.0 · SDD Starter · dez/2026`
 
 Um comando, uma tarefa, um diretório: `git worktree` + branch nova nascida do estado **remoto atual**
 da branch padrão. A outra ponta é a `sdd-release`.
@@ -333,7 +333,8 @@ a evidência — ela vai para o Passo 2, item 6.
    rodado do checkout principal, porque o script pode ainda não existir na branch de onde a frente nasceu.
    Ele só copia quando o nome é **idêntico** ao da frente (`DEFINE_RELATORIO_MENSAL.md` ↔
    `relatorio-mensal`), nunca sobrescreve o que a frente já tem e nunca segue link. Repasse em palavras:
-   quantos copiou e quais; cada `PARECIDO`, com o motivo ("o nome é parecido, não idêntico: não copiei")
+   quantos copiou e quais; cada `MOVIDO` (a investigação, `INVESTIGACAO_{F}.md`, é da frente: saiu do checkout
+   principal depois de conferida a cópia, e entra no 1º commit da frente); cada `PARECIDO`, com o motivo ("o nome é parecido, não idêntico: não copiei")
    e onde copiar à mão se for desta frente; cada `NAO_COPIADO` (o documento está num commit do checkout
    principal que ainda não foi enviado: enviar o commit e atualizar a frente, ou copiar à mão);
    `NADA A COPIAR` não é erro. Qualquer outro exit ⇒ diga a causa
@@ -369,7 +370,8 @@ a evidência — ela vai para o Passo 2, item 6.
    diga os valores descobertos e que, para as frentes herdarem, o `sdd/config.yaml` precisa ser commitado
    na branch padrão.
 
-**O que esta skill NÃO faz:** não commita, não faz push, não apaga, não integra. Só cria. Fechar a frente
+**O que esta skill NÃO faz:** não commita, não faz push, não apaga (salvo a investigação `MOVIDO` do passo 4, já
+copiada e conferida), não integra. Só cria. Fechar a frente
 é da `sdd-release`.
 
 ## Passo 3 — Responda
@@ -389,6 +391,10 @@ a evidência — ela vai para o Passo 2, item 6.
      à pasta onde foi aberta — nenhum cd muda isso. Build, commit e push rodam lá.`
 
 ## Por que cada regra existe
+
+- **A frente se conduz numa sessão aberta na pasta dela** — o `custo-feature.sh` lê as conversas pela pasta em que a
+  sessão foi aberta (`~/.claude/projects/<pasta convertida>`); conduzida de outra pasta, a frente sai com as fases
+  zeradas (a F42 saiu assim), e o script nunca adivinha a sessão pelo horário, porque outras rodam ao mesmo tempo.
 
 - **O pré-voo vem antes de qualquer criação** — sem remoto, com o remoto vazio ou sem login, o
   `git worktree add … origin/<padrão>` falha no meio; parar antes, dizendo a causa e que nada foi criado, é

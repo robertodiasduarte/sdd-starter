@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDD Investigar by RDD"
+  short_description: "Antes de mudar uma regra, mostra com prova como o sistema funciona hoje, só lendo."
+  default_prompt: "Use a skill sdd-investigar para investigar, só lendo o código e os dados, como este sistema funciona hoje na parte que eu quero mudar, e grave o documento da investigação da frente."
