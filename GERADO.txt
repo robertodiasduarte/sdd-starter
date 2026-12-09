@@ -1,9 +1,9 @@
-# GENERATED pelo sdd-open v2.45.2 (commit 92e96ff25085) com scripts/gerar-starter.py — não edite aqui.
+# GENERATED pelo sdd-open v2.46.1 (commit 9e1d385387bc) com scripts/gerar-starter.py — não edite aqui.
 2ea343c763d7df2ea9cd2f5e594276cadd4c1e87ad4c8bd625973f3c39081211  .gitattributes
-2daedd6577388ac28b837629fc119d8092276f6f97093ce95eb745073e167c7c  .github/workflows/auto-release.yml
+cfa88dd3d2fd2be52d6c6418cea1ffea2e0284b9667184935b849791fae5211d  .github/workflows/auto-release.yml
 78ad7cc8d954748ec624aef164a7b190275b3fb010d91d954b9f405fffff27e8  .github/workflows/ci.yml
-d4893ffd7a59a9118a1fa92acbec64885394d408c07e23075d6325bb1014782b  .github/workflows/release.yml
-6b721c1bc9573e66fd927eea520982636f5434c1c218a61c03eb21c88631e9f8  README.md
+baadc15f3f63890012ecf0479dcb41a59828e8c2e8dd91bd7b27c9e330225949  .github/workflows/release.yml
+122cacf3f8ee36e7068d0edcdee3d3c2f80614beaffd4dacc430a1852892d96a  README.md
 26002bbd3cf470f29a70b52ff7aac8463891ebad97a2b61d731fb40159e291df  docs/quickstart.md
 7c1849e000ea4c9d38a94975b378ec6feb51015c84460d657b158e552998f1d1  docs/quickstart.pt-BR.md
 12ff4e0cbbdd3a7b5a8f6e7054fba4dff4417e46536c08a14bf5ffda9c07c225  docs/workflow.md
@@ -15,6 +15,7 @@ c6ca3793d1bc0ef86cd38b8828bc0b2b0728154db389be9d03dc423e1bd0fda2  docs/workflow.
 10452967daca8db7e483e302c0d486449a8909b1fed2e9770f2a9bfd4bee8352  exemplos/baixar-nfse/README.md
 eb290cbf63a4ec70ed129dd3edf56b2a3e0eb0408efd6d353b10000b2850f8d8  scripts/check-gerado.py
 eb8458cdb7f97c4daebb906c69a18304649c87c8a57e1fa5b6fa54e3ab53cd3d  scripts/check-versions.py
+643950ee2e46af1894931cf405a90eec812455bc597726fa4b14637b649d3673  scripts/notas-assinatura.py
 391dac50d2b6b7baab2401a1e462efc2e282644b780b26fce97ba300e0ab8081  scripts/package.sh
 6561e974f6787bd75286babe685f49cf887383039d28daa38bef40df6f904beb  scripts/publish-check.sh
 3bbfb3f7f1d75157983d4083316f32cdd19b2a03f1ef0e383487fd8eff53b961  skills/sdd-auditoria-harness/GERADO.txt
