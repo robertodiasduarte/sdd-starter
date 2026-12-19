@@ -5,8 +5,8 @@ license: "MIT"
 metadata:
   author: "Roberto Dias Duarte"
   methodology: "Metodologia de Roberto Dias Duarte"
-  version: "1.6.3"
-  updated: "2026-11"
+  version: "1.6.5"
+  updated: "2026-12"
   source: "https://github.com/robertodiasduarte/sdd-starter/releases/latest"
 ---
 <!-- GENERATED pelo sdd-open (https://github.com/robertodiasduarte/sdd-open) com scripts/gerar-starter.py. Não edite
@@ -15,7 +15,7 @@ aqui: edite no sdd-open e gere de novo; o check-gerado.py do starter recusa a mu
 # UX Review Builder
 
 Na primeira resposta desta skill, informe a versão numa linha, uma vez só:
-`ux-review-builder v1.6.3 · SDD Starter · nov/2026`
+`ux-review-builder v1.6.5 · SDD Starter · dez/2026`
 
 ## Quick start
 
@@ -81,6 +81,7 @@ pergunta aberta: pergunta em negrito + como responder, com a saída "não sei"; 
 
 - Uma etapa por resposta; termine na decisão e pare.
 - Termo técnico só com a explicação junto, na primeira vez — inclusive os do Status (glossário na referência).
+- Código de frente, fatia, tarefa ou decisão (F62, s2, AT-005, D-4) sempre com uma frase curta do que é, toda vez que aparece, não só na primeira: "a F62 (a fila que não perde detalhe)", "a s2 (o verbo `decisao`)". Nas opções de uma pergunta, o código vai no fim, entre parênteses (item 5 do `PERGUNTA_DECISAO.md`).
 - Saída de comando nunca crua: quantos, quais, o que preocupa; nomes até 10, "e mais N". Comando só quando
   o aluno precisa rodá-lo, um por passo numerado, com o que esperar na tela.
 - Explique o porquê com o motivo do aluno, em vez de mencionar passos da skill ("conforme o passo N").

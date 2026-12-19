@@ -1,5 +1,5 @@
 # GENERATED pelo sdd-open com scripts/gerar-starter.py — não edite aqui: edite no sdd-open e gere de novo.
-af05b0d241c6091daf4b52a1adff68087fa61dc9b63f5d436385583d2ee73a09  SKILL.md
+f379188c91147be6acef67b964d32d6b373e41c716fe89cec2c74f374cb536fb  SKILL.md
 b302be9d3f6ab178a74c6bda5281b11be9ea8ffd8cafb6b8e48a2d89d2ff9145  agents/openai.yaml
 f06976f5b05bb4d0638b4c790ebd4fc458dbb241f1292bfc8267d02c268250d4  scripts/pr-comentarios.py
-d0426f32611fa747941cd49055a8e65f5b99ea6c143fa369b0aa5963cae3309e  scripts/segredos.py
+0082df9e9b4a9878aba638c1eec17a845dda95eaa23c2ede31b34638d8b9dad9  scripts/segredos.py

@@ -5,8 +5,8 @@ compatibility: Funciona na web (claude.ai, ChatGPT), onde o documento sai no cha
 license: MIT
 metadata:
   author: Roberto Dias Duarte
-  version: "2.6.0"
-  updated: "2026-11"
+  version: "2.7.2"
+  updated: "2026-12"
   source: "https://github.com/robertodiasduarte/sdd-starter/releases/latest"
   fase: "0"
 ---
@@ -16,7 +16,7 @@ aqui: edite no sdd-open e gere de novo; o check-gerado.py do starter recusa a mu
 # sdd-brainstorm — Fase 0 (opcional)
 
 Na primeira resposta desta skill, informe a versão numa linha, uma vez só, antes do Status:
-`sdd-brainstorm v2.6.0 · SDD Starter · nov/2026`
+`sdd-brainstorm v2.7.2 · SDD Starter · dez/2026`
 
 Explorar antes de especificar. O produto desta fase é **clareza**, não código: um documento
 que o `/sdd-define` consegue transformar em spec com pouca pergunta.
@@ -60,6 +60,7 @@ Toda resposta, nesta ordem (pule a parte sem conteúdo):
 
 - Uma etapa por resposta: termine na decisão e pare.
 - Termo técnico só com a explicação junto, na primeira vez, inclusive os do Status.
+- Código de frente, fatia, tarefa ou decisão (F62, s2, AT-005, D-4) sempre com uma frase curta do que é, toda vez que aparece, não só na primeira: "a F62 (a fila que não perde detalhe)", "a s2 (o verbo `decisao`)". Nas opções de uma pergunta, o código vai no fim, entre parênteses (item 5 do `PERGUNTA_DECISAO.md`).
 - Saída de comando nunca crua: quantos, quais, o que preocupa; nomes até 10, com "e mais N". Comando só
   quando o aluno precisa rodá-lo, um por passo numerado, com o que esperar na tela.
 - Explique o porquê com o motivo do aluno, em vez de mencionar passos da skill ("conforme o passo N").

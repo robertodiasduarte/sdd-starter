@@ -5,7 +5,7 @@ compatibility: "Requer git; para conferir o deploy, o gh (GitHub CLI) com o logi
 license: MIT
 metadata:
   author: Roberto Dias Duarte
-  version: "2.28.1"
+  version: "2.33.0"
   updated: "2026-12"
   source: "https://github.com/robertodiasduarte/sdd-starter/releases/latest"
   fase: "4"
@@ -16,7 +16,7 @@ aqui: edite no sdd-open e gere de novo; o check-gerado.py do starter recusa a mu
 # Release — fechar a frente com um OK
 
 Na primeira resposta desta skill, informe a versão numa linha, uma vez só:
-`sdd-release v2.28.1 · SDD Starter · dez/2026`
+`sdd-release v2.33.0 · SDD Starter · dez/2026`
 
 Verificar o que vai subir, mostrar **uma vez** o que vai para produção e — só depois do OK — integrar e
 publicar.
@@ -78,6 +78,7 @@ não um relatório técnico.
     antes de o código que o usa entrar no ar";
   - base atualizada — "se alguém publicou outra coisa enquanto esta tarefa era feita".
   Não fale em `HEAD`, índice, staged, merge-base, SHA, hash ou refspec: diga o efeito.
+- Código de frente, fatia, tarefa ou decisão (F62, s2, AT-005, D-4) sempre com uma frase curta do que é, toda vez que aparece, não só na primeira: "a F62 (a fila que não perde detalhe)", "a s2 (o verbo `decisao`)". Nas opções de uma pergunta, o código vai no fim, entre parênteses (item 5 do `PERGUNTA_DECISAO.md`).
 - **Não repasse saída de comando crua.** Traduza: quantos arquivos, quais (até 10, em lista simples, com
   "e mais N"), o que preocupa. Comando só aparece quando o aluno precisa rodá-lo — e então em passos
   numerados, um comando por passo, dizendo o que esperar na tela.

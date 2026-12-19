@@ -1,5 +1,5 @@
 # GENERATED pelo sdd-open com scripts/gerar-starter.py — não edite aqui: edite no sdd-open e gere de novo.
-29ca37e8db26f5449fcc151779d2026309733b292108446dcdf775898f08e0df  SKILL.md
+366e54c7a75d6c37012c5a69d30c6e3794b2c345d8a444070c8695bb9cbef6fb  SKILL.md
 8378c9412842eaf6f16101da77f8e2fb655d88f81cee88158f482fc1de3d6c62  agents/openai.yaml
 4f53a843597f7b737e6b84e9d6a1b99e555168d90fda13ee119ebd7a15dc5cfd  assets/DESIGN_TEMPLATE.md
 90e3ddb30c37fc9b21190e954e8e740dab7832639f3d2635b9cc727920626fa0  references/advisor-review.md

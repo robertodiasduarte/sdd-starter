@@ -1,4 +1,4 @@
 # GENERATED pelo sdd-open com scripts/gerar-starter.py — não edite aqui: edite no sdd-open e gere de novo.
-2ef4037c7930d6a63e1953fcf8ba64a8df11666f3f7d20b7c281e23a4bc6a33e  SKILL.md
+353be1550f44e3c80a07502ba1163638e905e410eb1b68138a86fdf5d0ffcbfc  SKILL.md
 31d23b2921151c3acb996ff9343fa595c7b0e44318abb939a19b2af7a0f570f4  agents/openai.yaml
 8b53c088fc29004af881486973c6bcf0a53cc72f409522ac8bad7319d2f04534  scripts/inventario.sh

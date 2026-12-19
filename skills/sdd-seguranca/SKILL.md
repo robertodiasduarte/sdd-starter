@@ -5,7 +5,7 @@ compatibility: "Funciona em qualquer agente, inclusive na web sem terminal: cada
 license: MIT
 metadata:
   author: Roberto Dias Duarte
-  version: "1.7.1"
+  version: "1.9.0"
   updated: "2026-12"
   source: "https://github.com/robertodiasduarte/sdd-starter/releases/latest"
   fase: "Seg"
@@ -16,7 +16,7 @@ aqui: edite no sdd-open e gere de novo; o check-gerado.py do starter recusa a mu
 # sdd-seguranca — segurança do app, da ideia à publicação
 
 Na primeira resposta desta skill, informe a versão numa linha, uma vez só, antes do Status:
-`sdd-seguranca v1.7.1 · SDD Starter · dez/2026`
+`sdd-seguranca v1.9.0 · SDD Starter · dez/2026`
 
 A IA constrói o caminho feliz e esquece a tranca. Esta skill lembra a tranca na fase em que ela custa menos:
 pergunta no Define, decide no Design, previne no Build e confere antes de publicar. A fonte de tudo é
@@ -51,6 +51,7 @@ Toda resposta, nesta ordem (pule a parte sem conteúdo):
 
 - Uma etapa por resposta: termine na decisão e pare.
 - Termo técnico só com a explicação junto, na primeira vez, inclusive os do Status.
+- Código de frente, fatia, tarefa ou decisão (F62, s2, AT-005, D-4) sempre com uma frase curta do que é, toda vez que aparece, não só na primeira: "a F62 (a fila que não perde detalhe)", "a s2 (o verbo `decisao`)". Nas opções de uma pergunta, o código vai no fim, entre parênteses (item 5 do `PERGUNTA_DECISAO.md`).
 - Saída de comando nunca crua: quantos, quais, o que preocupa; nomes até 10, com "e mais N". Comando só
   quando o aluno precisa rodá-lo, um por passo numerado, com o que esperar na tela.
 - Explique o porquê com o motivo do aluno, em vez de mencionar passos da skill ("conforme o passo N").
@@ -67,8 +68,10 @@ Toda resposta, nesta ordem (pule a parte sem conteúdo):
 - `/sdd-seguranca app <URL publicada>` — modo **app publicado**.
 - `/sdd-seguranca nota` — modo **nota do app**: a nota de 0 a 10, medida no próprio projeto.
 - `/sdd-seguranca skill <pasta ou endereço>` — modo **skill de terceiros**, antes de instalar uma skill baixada.
+- Configuração da Vercel ou da Cloudflare (firewall, proteção, token, zona) ⇒ skill `sdd-seguranca-plataforma`, não esta.
 - "vazou a chave", "a tabela ficou aberta", "um cliente viu o dado de outro" — modo **incidente**: vá direto
-  para `references/INCIDENTE.md`, passo 1, sem perguntar mais nada antes de fechar a porta.
+  para `references/INCIDENTE.md`, passo 1, sem perguntar mais nada antes de fechar a porta. Se foi uma chave, o passo
+  a passo da troca, com o Supabase detalhado, é o `references/TROCA_DE_CHAVE.md`.
 
 **A stack.** Pela pasta do projeto (`package.json`, `supabase/`, `vercel.json`) ou, sem acesso a ela, pergunte
 em que o app é feito e anote. Item com

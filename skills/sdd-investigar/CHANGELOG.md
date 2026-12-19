@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.4 - 2026-12
+
+- Abertura: logo depois da versão, a skill repete a linha do `sdd/bin/abertura.sh`: a assinatura, se o SDD Open do projeto está em dia e se a cópia carregada é a do projeto (F66).
+
+## 1.0.3 - 2026-12
+
+- Código de frente, fatia, tarefa ou decisão sempre com uma frase curta do que é, toda vez que aparece (F62, s2, AT-005, D-4).
+
 ## 1.0.2 - 2026-12
 
 - O caminho de dados fica com o aluno: o agente consulta só pela ferramenta de leitura que o aluno já abriu no

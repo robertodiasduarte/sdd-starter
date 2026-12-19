@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDD NBC Review by RDD"
+  short_description: "Revisa os requisitos contábeis de um DEFINE contra as Normas Brasileiras de Contabilidade."
+  default_prompt: "Use a skill sdd-nbc-review para revisar o DEFINE enviado contra as bases NBC do projeto, com um veredito por requisito e uma decisão minha por achado."
