@@ -40,12 +40,13 @@ Quando o domínio cresce, três tipos de apoio aparecem — nenhum é necessári
 | `log` | `log.md` | Histórico só de acréscimo: `## [AAAA-MM-DD] <operação> \| <título>`, uma entrada por operação que grava. Sem limite de linhas: lê-se o fim (`grep '^## \[' log.md \| tail -5`) |
 | fontes de referência | `fontes/` (perfil geral, opcional) | Material de referência guardado como veio (manual, POP, política), sem SHA obrigatório; fica fora do check de órfão e de link. Dado de cliente não entra |
 
-No **perfil normativo** (`perfil: normativo` no registro), mais quatro, todos ligados a datas e fontes — detalhes em [normativo.md](normativo.md):
+No **perfil normativo** (`perfil: normativo` no registro), mais cinco, todos ligados a datas e fontes — detalhes em [normativo.md](normativo.md):
 
 | Tipo | Onde | O que é | Obrigatório? |
 |---|---|---|---|
 | `rule` | `rules/*.md` | Regra atômica com vigência, fonte, status e (opcional) implementação e teste | sim, ≥ 1 |
 | catálogo de fontes | `fontes/CATALOGO.md` | Cada documento citado, com degrau normativo, versão, data de captura e SHA-256 | sim |
+| ficha do ato | `fontes/fichas/*.md` | A quem uma decisão ou solução de consulta obriga e se ainda vale (até 80 linhas) | para decisão judicial ou administrativa |
 | `tabela` | `tabelas/AAAA-MM-DD/*.json` | Valores por vigência — uma pasta por data de início | quando houver |
 | `caso` | `casos/*.json` | Entrada e resultado esperado de uma regra (o antigo `test-case`) | quando houver |
 
@@ -106,7 +107,7 @@ Detalhes em [sourcing.md](sourcing.md).
 
 ## 6b. Manutenção: a base continua navegável
 
-Depois da primeira escrita, a base muda por quatro modos (Ingerir, Arquivar, Revisar, Adotar), descritos em
+Depois da primeira escrita, a base muda por cinco modos (Ingerir, Arquivar, Revisar, Adotar, Pesquisar), descritos em
 [manutencao.md](manutencao.md). O validador confere o que dá para medir:
 
 - **órfão:** todo arquivo de `concepts/`, `patterns/` e `reference/` tem de ser alcançado por links a partir do

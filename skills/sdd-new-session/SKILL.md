@@ -12,7 +12,7 @@ compatibility: Requer git >= 2.20 e um agente com acesso ao terminal (bash, zsh 
 license: MIT
 metadata:
   author: Roberto Dias Duarte
-  version: "1.16.2"
+  version: "1.16.3"
   updated: "2026-12"
   source: "https://github.com/robertodiasduarte/sdd-starter/releases/latest"
   fase: "0"
@@ -23,7 +23,7 @@ aqui: edite no sdd-open e gere de novo; o check-gerado.py do starter recusa a mu
 # sdd-new-session — abrir uma frente
 
 Na primeira resposta desta skill, informe a versão numa linha, uma vez só, antes do Status:
-`sdd-new-session v1.16.2 · SDD Starter · dez/2026`
+`sdd-new-session v1.16.3 · SDD Starter · dez/2026`
 
 Um comando, uma tarefa, um diretório: `git worktree` + branch nova nascida do estado **remoto atual**
 da branch padrão. A outra ponta é a `sdd-release`.

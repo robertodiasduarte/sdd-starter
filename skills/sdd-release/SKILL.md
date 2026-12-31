@@ -5,7 +5,7 @@ compatibility: "Requer git; para conferir o deploy, o gh (GitHub CLI) com o logi
 license: MIT
 metadata:
   author: Roberto Dias Duarte
-  version: "2.33.0"
+  version: "2.34.0"
   updated: "2026-12"
   source: "https://github.com/robertodiasduarte/sdd-starter/releases/latest"
   fase: "4"
@@ -16,7 +16,7 @@ aqui: edite no sdd-open e gere de novo; o check-gerado.py do starter recusa a mu
 # Release — fechar a frente com um OK
 
 Na primeira resposta desta skill, informe a versão numa linha, uma vez só:
-`sdd-release v2.33.0 · SDD Starter · dez/2026`
+`sdd-release v2.34.0 · SDD Starter · dez/2026`
 
 Verificar o que vai subir, mostrar **uma vez** o que vai para produção e — só depois do OK — integrar e
 publicar.

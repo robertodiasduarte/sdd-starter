@@ -78,8 +78,8 @@ Só em `Tipo=loop`, 3 linhas a mais na tabela, porque a `sdd-loop-builder` para 
 ### Contrato por ferramenta
 
 Um bloco `#### Ferramenta N:` por linha `ferramenta`, onde N é o `#` da linha no inventário. Copie o molde
-abaixo e troque o que está entre chaves; o molde fica dentro de uma cerca de código para o
-`design-lint.py` não o ler como contrato já preenchido.
+abaixo e troque o que está entre chaves; o molde fica dentro de uma cerca de código para não ser
+lido como contrato já preenchido.
 
 ```text
 #### Ferramenta {N}: {nome}

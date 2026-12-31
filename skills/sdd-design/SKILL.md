@@ -5,7 +5,7 @@ compatibility: "Funciona na web (claude.ai, ChatGPT), onde o documento sai no ch
 license: MIT
 metadata:
   author: Roberto Dias Duarte
-  version: "2.15.2"
+  version: "2.20.0"
   updated: "2026-12"
   source: "https://github.com/robertodiasduarte/sdd-starter/releases/latest"
   fase: "2"
@@ -16,7 +16,7 @@ aqui: edite no sdd-open e gere de novo; o check-gerado.py do starter recusa a mu
 # SDD Design
 
 Na primeira resposta desta skill, informe a versão numa linha, uma vez só:
-`sdd-design v2.15.2 · SDD Starter · dez/2026`
+`sdd-design v2.20.0 · SDD Starter · dez/2026`
 
 ## Quick start
 
@@ -29,14 +29,15 @@ Transformar Brainstorm + DEFINE em um DESIGN técnico implementável.
 5. Identificar lacunas técnicas que impedem arquitetura ou File Manifest concretos.
 6. Perguntar apenas o necessário, preferencialmente uma pergunta principal por interação.
 7. Criar a arquitetura e documentar decisões significativas como ADRs inline.
-8. Criar File Manifest completo, padrões de código, fluxo de dados, integrações e estratégia de testes.
+8. Criar File Manifest completo, padrões de código, fluxo de dados, integrações, estratégia de testes e a seção
+   `## Landmines aplicáveis` (passo 13b).
 9. Aplicar a regra condicional de LLM Prompts de [references/llm-prompts.md](references/llm-prompts.md).
 10. Preencher obrigatoriamente [assets/DESIGN_TEMPLATE.md](assets/DESIGN_TEMPLATE.md).
 11. Reler o DESIGN contra o checklist de qualidade desta skill.
 12. Salvar ou entregar `DESIGN_{FEATURE_NAME}.md`.
 13. Encerrar o documento somente com `Execute o **SDD Build by RDD**.`
 
-Consultar [references/design-protocol.md](references/design-protocol.md) durante todo o fluxo. Consultar [references/advisor-review.md](references/advisor-review.md) somente se houver uma revisão técnica externa formal antes do Build.
+Consultar [references/design-protocol.md](references/design-protocol.md) durante todo o fluxo. Consultar [references/advisor-review.md](references/advisor-review.md) somente se houver uma revisão técnica externa formal antes do Build: o revisor pode responder "sem achado bloqueante", aponta de 0 a 3 riscos e cada nota recebe um veredito em português (`APLICADA`, `REBATIDA_EVIDENCIA` ou `REBATIDA_ESCOPO`) no `## Advisor Ledger`.
 
 ## Dados necessários
 
@@ -152,7 +153,17 @@ Antes de desenhar, confirmar:
 - requisitos críticos não têm contradições;
 - `LLM Prompts` é literalmente `true` ou `false`;
 - o Verify Gate existe ou há um sinal objetivo de conclusão;
-- Out of Scope está explícito.
+- Out of Scope está explícito;
+- as revisões das normas estão fechadas: leia, no Technical Context do DEFINE, as linhas `Revisão NBC`, `Revisão RTC` e `Revisão IRPF`, e os relatórios `NBC_REVIEW_{FEATURE_NAME}.md`, `RTC_REVIEW_{FEATURE_NAME}.md` e `IRPF_REVIEW_{FEATURE_NAME}.md`, se existirem.
+
+**Revisão aberta para o Design.** Pare antes de escrever, e diga qual revisão e qual achado, quando (é a mesma conferência do script `revisoes-define.py`; se uma linha cita um relatório que você não recebeu, peça o relatório):
+- a linha diz `pendente`, `falhou` ou outra coisa que não é `N.A. — <motivo>`, `dispensada — <motivo>` ou o nome do relatório;
+- a linha é `N.A.` sem motivo, ou dispensa sem motivo, sem nome ou sem data válida na nota;
+- a linha cita um relatório que não é o deste DEFINE (`NBC_REVIEW_<F>.md`, `RTC_REVIEW_<F>.md`, `IRPF_REVIEW_<F>.md`) ou que falta em `sdd/reviews/`;
+- um relatório da feature, citado ou não (vale também com a linha `N.A.` ou `dispensada`), não se lê, ou, fora de bloco de código: não tem `**Resultado:**` com `REVISADO`, `NAO_SE_APLICA` ou `FORA_DA_JURISDICAO`; não tem a seção `## Achados`; em `REVISADO`, não tem a seção `## Vereditos por AT` (relatório cortado); tem título de achado fora de `### A<n> · <AT-nnn|novo> · <veredito> · <tipo> · <força>` (sem o tipo, só no relatório NBC antigo); ou tem linha `**Decisão:**` fora de um achado, ou duas no mesmo;
+- um achado está sem decisão (`aplicar`, `recusar` ou `adiar`), sem quem decidiu, sem data e hora em UTC que existam (`AAAA-MM-DDTHH:MMZ`), recusado sem motivo, adiado sem motivo (exceto no relatório NBC antigo, de títulos sem o tipo), ou aplicado num conflito (com `Leitura A`/`Leitura B`) sem a `Leitura escolhida`.
+
+Quem decide é o usuário, um achado por vez. DEFINE sem as linhas (versão anterior): avise em 1 linha que as revisões `sdd-nbc-review`, `sdd-rtc-review` e `sdd-irpf-review` podem ser pedidas antes do Design, e siga. Não diga que leu um relatório que não recebeu.
 
 Se algum desses pontos bloquear arquitetura, perguntar ao usuário. Não “corrigir” silenciosamente o DEFINE.
 
@@ -222,14 +233,9 @@ Evitar nova abstração quando uma estrutura existente atende ao requisito.
 
 ### 7. Documentar Key Decisions como ADRs inline
 
-Para cada decisão significativa, registrar:
-- Status;
-- Date;
-- Context;
-- Choice;
-- Rationale;
-- Alternatives Rejected;
-- Consequences.
+Para cada decisão significativa, registrar Status, Date, Context, Premissas, Choice, Rationale, Alternatives Rejected e Consequences.
+
+Premissas: na decisão que depende de comportamento externo ou de dado, uma por linha, com origem (`codigo`, `dados`, `documentado`, `informado`, cada uma com a sua evidência) e estado (`conferida` ou `pendente`); senão, `nenhuma`. Premissa `pendente` numa decisão de risco: ofereça a sondagem só leitura antes de gravar, com as travas de `references/design-protocol.md` (Gate de decisão).
 
 Registrar decisões que mudam arquitetura, custo de manutenção, contratos, dados, deployment, segurança ou testabilidade.
 
@@ -241,13 +247,9 @@ Quando a escolha vier diretamente do DEFINE, preservar a decisão e explicar ape
 
 Listar todos os arquivos que o Build deverá criar, modificar ou excluir.
 
-Cada linha deve conter:
-- número;
-- caminho;
-- ação;
-- propósito;
-- owner/agent;
-- dependências.
+Cada linha deve conter número, caminho, ação, propósito, owner/agent e dependências; nenhuma coluna a mais.
+
+Logo depois do manifest, `## Recuperação` (`| # | Efeito | Como desfazer | Reversível? |`): uma linha por migration, edge function, cron ou escrita em dado de produção do manifest, com a estratégia na irreversível (`references/design-protocol.md`, Gate do File Manifest); sem efeito, `N.A. — <motivo>`.
 
 Regras:
 - usar caminhos reais do projeto quando disponíveis;
@@ -258,11 +260,13 @@ Regras:
 - evitar dependência circular;
 - numerar dependências pelo índice do manifest.
 
-Se agentes especializados não forem conhecidos, usar `(general)` e registrar `Agent Discovery: Not available`.
+Se agentes especializados não forem conhecidos, usar `(general)` e registrar `Agent Discovery: Not available`. O Agent
+Assignment Rationale é condicional: sem consumidor (Build sem agentes especialistas), `N.A. — <motivo>`, e a subseção fica.
 
 ### 9. Definir Code Patterns
 
-Fornecer snippets curtos e copy-paste ready somente para padrões-chave que reduzam ambiguidade no Build.
+Cite o padrão que já existe, não cole o código dele (`patterns/<x>.md §Esqueleto` ou `arquivo:linha`, com o que muda).
+Snippet curto e copy-paste ready só sem padrão para citar, e só para padrões-chave que reduzam ambiguidade no Build.
 
 Priorizar:
 - assinatura/interface central;
@@ -321,6 +325,8 @@ Não inventar credenciais, endpoints ou limites.
 
 Se não houver integrações, usar `None`.
 
+Logo depois, `## Interfaces entre camadas` quando o manifest toca 2 ou mais camadas do projeto: uma linha por fronteira (`references/design-protocol.md`, Gate de operabilidade); com 1 camada, `N.A. — <motivo>`.
+
 ### 13. Planejar Testing Strategy
 
 Mapear requisitos e riscos para testes:
@@ -332,6 +338,19 @@ Mapear requisitos e riscos para testes:
 Não inventar ferramenta se o projeto não a usa ou o usuário não a confirmou.
 
 Preservar alinhamento com Acceptance Tests e Verify Gate do DEFINE.
+
+### 13b. Registrar as Landmines aplicáveis
+
+O DESIGN sempre tem `## Landmines aplicáveis`, logo depois do File Manifest, mesmo que o template não a traga: o `design-lint.py` reprova o DESIGN sem ela quando ele entra no projeto. Com o playbook colado pelo usuário (o arquivo de landmines que o init cria em `sdd/`), uma linha por entrada que toca as superfícies do manifest (nenhuma: `0 aplicáveis` e a lista do que procurou). Sem o playbook, não finja a varredura: use a 2ª linha abaixo, como está. Mantenha a primeira coluna como `Fonte` e a última como `Veredito`: é por esses nomes que o curador do playbook conta a landmine.
+
+```markdown
+## Landmines aplicáveis
+
+| Fonte | Superfície | Veredito |
+|---|---|---|
+| `LM-012` | hash SHA-256 inteiro | ✔ tratado: … |
+| — | N.A. | modo web sem o playbook: a varredura roda quando o DESIGN entra no projeto |
+```
 
 ### 14. Definir Error Handling
 
@@ -347,7 +366,7 @@ Registrar retry apenas quando seguro e compatível com idempotência.
 
 ### 15. Definir Configuration, Security e Observability
 
-Configuration:
+Configuration (condicional: sem código que leia configuração nova, `N.A. — <motivo>`, e a seção fica):
 - externalizar tunables;
 - evitar segredo em código;
 - marcar origem de valores sensíveis.
@@ -360,7 +379,7 @@ Security:
 - least privilege;
 - riscos específicos da feature.
 
-Observability:
+Observability (condicional: sem quem acompanhe log, métrica ou alerta, `N.A. — <motivo>`; Security é sempre preenchida):
 - logs;
 - métricas;
 - tracing quando aplicável;
@@ -434,22 +453,23 @@ Antes de marcar `Ready for Build`:
 - [ ] Contexto técnico observado ou explicitamente confirmado.
 - [ ] Architecture Overview claro, com o diagrama num bloco ```` ```text ````.
 - [ ] Components coerentes com o diagrama.
-- [ ] Decisões significativas documentadas com racional.
+- [ ] Decisões significativas documentadas com racional; premissas com origem e estado; sondagem só leitura oferecida, com as travas, na pendente de risco.
 - [ ] Alternatives Rejected e Consequences registradas nas decisões relevantes.
 - [ ] File Manifest completo, com testes/configuração quando aplicável.
 - [ ] Paths não foram falsamente apresentados como observados.
 - [ ] Dependências do File Manifest não são circulares; `Total Files` é igual ao número de linhas do manifest.
+- [ ] `## Recuperação` para cada efeito persistente; `## Interfaces entre camadas` com 2+ camadas (ou `N.A. — <motivo>`).
 - [ ] Toda decisão tem os rótulos do asset (Status, Context, Choice, Rationale, Alternatives Rejected, Consequences).
 - [ ] Requirements Traceability liga cada AT e cada MUST a um componente ou arquivo.
-- [ ] Code Patterns são copy-paste ready e compatíveis com a stack.
+- [ ] Code Patterns citam o padrão existente (`patterns/<x>.md §Esqueleto` ou `arquivo:linha`); snippet só sem padrão, copy-paste ready e compatível com a stack.
+- [ ] Agent Assignment, Configuration (sem segredo hardcoded) e Observability (sinais úteis) preenchidas quando há consumidor, ou `N.A. — <motivo>`, nunca removidas.
 - [ ] LLM Prompts segue a regra condicional.
 - [ ] Data Flow é coerente com arquitetura.
 - [ ] Integration Points têm comportamento de falha.
-- [ ] Testing Strategy cobre requisitos e riscos.
+- [ ] Testing Strategy cobre requisitos e riscos, numa tabela.
+- [ ] `## Landmines aplicáveis` existe: as linhas da varredura, `0 aplicáveis` ou a linha N.A. do modo web.
 - [ ] Error Handling cobre falhas relevantes.
-- [ ] Configuration não contém segredos hardcoded.
 - [ ] Security Considerations são específicas.
-- [ ] Observability define sinais úteis.
 - [ ] Não há item Out of Scope planejado para implementação.
 - [ ] Não há placeholder, TBD ou clarificação bloqueante.
 - [ ] A releitura do documento contra este checklist foi feita.
@@ -467,7 +487,7 @@ Antes de marcar `Ready for Build`:
 - File Manifest não pode ser concretizado: manter status de rascunho e clarificar.
 - Biblioteca/serviço não confirmado: apresentar alternativas e perguntar se a escolha for bloqueante.
 - Usuário quiser encerrar com pendência bloqueante: entregar `Draft`/`Needs Clarification`, sem afirmar `Ready for Build`.
-- Revisão externa formal: aplicar [references/advisor-review.md](references/advisor-review.md) e registrar cada nota como APPLIED ou REBUTTED.
+- Revisão externa formal: aplicar [references/advisor-review.md](references/advisor-review.md) e registrar cada nota no `## Advisor Ledger` como `APLICADA`, `REBATIDA_EVIDENCIA` ou `REBATIDA_ESCOPO`.
 
 ---
 

@@ -5,7 +5,7 @@ compatibility: Skill de documento — nao requer ferramenta externa. Consumida p
 license: MIT
 metadata:
   author: Roberto Dias Duarte
-  version: "2.3.2"
+  version: "2.3.3"
   updated: "2026-12"
   source: "https://github.com/robertodiasduarte/sdd-starter/releases/latest"
   fase: "3-apoio"
@@ -16,7 +16,7 @@ aqui: edite no sdd-open e gere de novo; o check-gerado.py do starter recusa a mu
 # Prompt Builder
 
 Na primeira resposta desta skill, informe a versão numa linha, uma vez só, antes do Status:
-`sdd-prompt-builder v2.3.2 · SDD Starter · dez/2026`
+`sdd-prompt-builder v2.3.3 · SDD Starter · dez/2026`
 
 Produzir um único prompt operacional pronto para uso em runtime. Priorizar o menor prompt que preserve clareza, controle de saída, recuperabilidade e fidelidade ao contexto fornecido.
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDD IRPF Review by RDD"
+  short_description: "Revisa os requisitos de um DEFINE contra as regras do imposto de renda da pessoa física."
+  default_prompt: "Use a skill sdd-irpf-review para revisar o DEFINE enviado contra a base do imposto de renda da pessoa física do projeto, com a data-base de cada regra e uma decisão minha por achado."

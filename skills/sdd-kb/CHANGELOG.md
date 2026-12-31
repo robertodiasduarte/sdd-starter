@@ -1,5 +1,45 @@
 # Changelog — sdd-kb
 
+## 2.5.0 — dez/2026
+
+Modo Pesquisar: com o sim da pessoa, a skill procura atos e normas em site oficial e mostra candidatos antes de gravar (F93).
+
+- `references/pesquisar.md`, novo: as nove regras do modo, onde procurar cada tipo de ato (com o acesso automático testado em
+  27/12/2026) e o formato da lista. É o quinto modo de `references/manutencao.md`.
+- Antes de buscar, a skill mostra o recorte (assunto, tributo, período, tipos de ato, sites), sem dado de cliente, e espera
+  a resposta. Até 10 candidatos e 20 páginas abertas por rodada.
+- A lista separa "Encontrado", "Procurado e não encontrado" e "Não consegui acessar". Ato visto só no resumo do buscador não
+  é candidato. Site que recusa acesso automático não é contornado: a pessoa baixa o documento.
+- O que a pessoa aceita segue para o Ingerir, com plano de impacto e aprovação próprios. Sem internet, a entrega é o roteiro
+  do que procurar e onde.
+- Pergunta comum sobre a base se responde pela base, sem abrir site nem buscar.
+- A oferta sai uma vez, ao criar uma base normativa. O molde do índice normativo ganha a linha "Última pesquisa", gravada só
+  depois da escolha da pessoa e com as lacunas, inclusive, com a data delas, as de pesquisas anteriores ainda abertas.
+- Cinco casos novos em `evals/cases.json`.
+- **Compatibilidade:** nenhum script mudou. Base sem a linha "Última pesquisa" continua válida e sem aviso novo; o `log.md` não
+  ganha operação, então a base pesquisada nesta versão abre também na 2.4.0.
+
+## 2.4.0 — dez/2026
+
+Decisão judicial, decisão administrativa, solução de consulta e orientação oficial entram na base com a força que têm (F93).
+
+- Três tipos de fonte novos: `decisao-judicial`, `decisao-administrativa` e `orientacao-oficial` (perguntas e respostas,
+  comunicado, notícia de órgão público). A documentação passa a separar as normas, em ordem de força, dos atos que
+  interpretam ou afastam norma.
+- **Ficha do ato** em `fontes/fichas/<id>.md` (molde `FICHA_TEMPLATE.md`): quem o ato obriga, se ainda vale, quem o
+  classificou e quando. Obrigatória para decisão judicial e administrativa; solução de consulta sem ficha só gera `WARN`.
+- **Teto do status:** `confirmado` só sobre norma ou sobre ato que obriga a administração tributária e está vigente. Ato
+  provisório, com recurso pendente, que só vale entre as partes ou só obriga julgadores, e orientação oficial: no máximo `premissa`. Regra
+  aberta sobre ato superado reprova.
+- Decisão que suspende ou afasta uma regra reprova enquanto a regra não declarar o conflito.
+- Campo `apoio` na regra: fontes que a reforçam, na célula Fonte do RULE_MAP. Regra sem `apoio` gera a mesma linha de antes.
+- CPF ou CNPJ formatado na ficha reprova; número de processo passa.
+- **Compatibilidade:** base sem os tipos novos, sem `fontes/fichas/` e sem `apoio` dá o mesmo resultado da 2.3.4, e não
+  precisa regerar o RULE_MAP. Base com solução de consulta ganha um aviso por solução sem ficha. **O caminho de volta não
+  existe:** a `sdd-kb` anterior reprova base com tipo novo (`degrau ... unknown`) e com `apoio` (o RULE_MAP diverge); quem
+  divide a base com outra pessoa atualiza as duas instalações.
+- `gate.sh`: 10 aceitas e 26 rejeitadas (eram 7 e 17).
+
 ## 2.3.4 — dez/2026
 
 - RULE_MAP: regra sem data final (`vigencia.ate: null`) sai com a célula Vigência "`<de>` → sem termo final", para

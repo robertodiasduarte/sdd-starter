@@ -1,0 +1,4 @@
+interface:
+  display_name: "SDD RTC Review by RDD"
+  short_description: "Revisa os requisitos fiscais de um DEFINE contra a reforma tributária do consumo."
+  default_prompt: "Use a skill sdd-rtc-review para revisar o DEFINE enviado contra as bases da reforma tributária do projeto, com a data-base de cada regra e uma decisão minha por achado."

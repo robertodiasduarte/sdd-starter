@@ -43,6 +43,12 @@ veredito nem tira nenhum achado. Revise o AT onde ela aparece como revisaria qua
    - `REVISADO` — todo o resto. **Na dúvida, revisa.** Um termo do alarme do `procedimento.md` no DEFINE (receita —
      até "a Receita" como órgão, salvo "Receita Federal/Estadual/Municipal" —, estoque, provisão, DRE…) impede o
      N.A.: aí você revisa.
+   **Fora da jurisdição com termo do alarme exige prova.** Se o DEFINE tem termo do alarme, o `FORA_DA_JURISDICAO`
+   só vale com a linha `**Jurisdição:** "<trecho>"` no cabeçalho: um trecho copiado à letra do DEFINE, numa linha só
+   (quebra de linha vira espaço), que nomeia um país, bloco ou norma estrangeira da lista "Jurisdições" do
+   `procedimento.md` (ex.: "escritório de contabilidade em Portugal"). Escolha o trecho mais curto que nomeia o país
+   e diz que o sistema é de lá; Peru, Angola, Chile, China e Índia só valem na forma de país ("no Peru", "em Angola"). Sem trecho assim no DEFINE, o descarte não tem prova: revise (`REVISADO`). Sem termo
+   do alarme, a linha é opcional; escreva-a mesmo assim quando o DEFINE nomeia o país.
    Em N.A. e fora da jurisdição, o relatório fica só com o cabeçalho (com o `**Motivo:**` de 1 linha em palavras do
    contador), a seção `## Achados` com a linha `Nenhum achado.` (o `conferir` exige a seção) e a linha fixa do fim;
    vá ao passo 7.
@@ -58,29 +64,38 @@ veredito nem tira nenhum achado. Revise o AT onde ela aparece como revisaria qua
      contábil que o funil não cobre.
    Quando o DEFINE manda a regra de um AT a outro arquivo (outra skill, outro documento), escreva a linha única de
    `## Regra delegada` com o arquivo; você não revisa esse arquivo.
-5. **Requisito que falta** (achado `novo`, sempre `incompleto`). Para cada base citada na tabela de vereditos (as
+5. **Requisito que falta** (achado `novo`, sempre `incompleto` e `aprimoramento`). Para cada base citada na tabela de vereditos (as
    bases que algum AT toca), percorra as regras do funil **dessa base** e pergunte: o DEFINE precisa desta regra e
    não a trata em AT nenhum? Só o que responde "sim" vira achado `novo`, citando a regra do funil dessa base. Base
    que nenhum AT toca fica de fora, por mais que tenha regra no funil: o requisito que falta é só nos temas do
    DEFINE. Exceção: a base `nbc-quadro-geral` (qual norma vale para a entidade, porte, enquadramento e transição)
    conta sempre como tocada num relatório REVISADO, porque é premissa de todo DEFINE contábil.
-6. **Cada achado**, pelo molde, na ordem: divergentes, depois incompletos, por último os `novo`; numere A1, A2, …
-   - Título: `### A<n> · <AT-nnn | novo> · <divergente | incompleto> · <força>`. O veredito do achado é o mesmo da
-     tabela, e a coluna `Achado` da tabela aponta o `A<n>`.
-   - **Força.** `Confira antes de aceitar — regra premissa` quando alguma regra citada tem status `premissa`;
+6. **Cada achado**, pelo molde, na ordem: correções, aprimoramentos (os `novo` por último deles), recomendações;
+   numere A1, A2, …
+   - Título: `### A<n> · <AT-nnn | novo> · <veredito> · <tipo> · <força>`. O tipo sai do veredito: divergente ⇒
+     `correção`; incompleto ⇒ `aprimoramento`; de acordo ⇒ `recomendação`. "fora da base" não tem achado. O veredito do
+     achado é o mesmo da tabela, e a coluna `Achado` da tabela aponta o `A<n>`.
+   - **Recomendação** só em AT de acordo e só por um destes 2 motivos, na linha `- **Motivo da recomendação:**`:
+     `conflito entre fontes` (alguma regra citada tem `conflito_com`) ou `premissa ou data não confirmada` (alguma regra
+     citada tem `status: premissa`). Sem um deles, o AT de acordo não tem achado.
+   - **Força.** Recomendação: sempre `Confira antes de aceitar — <motivo da recomendação>`. Nos outros tipos,
+     `Confira antes de aceitar — regra premissa` quando alguma regra citada tem status `premissa`;
      `Confira antes de aceitar — base ainda não revisada por você` quando alguma vem de base `PENDENTE DE REVISÃO`;
      as duas, no mesmo motivo, quando valem as duas. Só sem nenhuma delas, `Corrigir`.
    - **Regras:** o id entre colchetes com o link para `../kb/<base>/rules/<ID>.md`, seguido da norma e do item que a
      regra cita. Nunca cite id que não está no funil, nem norma, item ou artigo que a regra não traz.
    - **O DEFINE diz:** o trecho, copiado, em até 2 linhas (no `novo`, "nada sobre o tema"). **A norma diz:** 1 a 2
      frases, pelo texto da regra. **Sugestão (EARS):** o AT reescrito (ou o AT novo) em EARS, no padrão do DEFINE.
-     **Teste com números:** 1 exemplo com valores de entrada e o resultado esperado.
+     **Teste com números:** 1 exemplo com valores de entrada e o resultado esperado. Na recomendação, no lugar da
+     Sugestão e do Teste, **Premissa sugerida:** a frase que o DEFINE ganha se o contador aplicar.
    - **Decisão:** sempre `pendente · **Quem:** — · **Quando:** — · **Motivo:** —`.
 7. **Grave o relatório** no `saida:`, pelo molde, sem o comentário de preenchimento:
    - copie à letra as linhas fixas, trocando só os valores: o cabeçalho em negrito, os títulos de seção, a linha
      `> Esta revisão não é aconselhamento contábil…` e a última linha `A skill recomenda; o contador decide e
      responde.`;
    - `**Escopo:**` como está em `escopo:`; `**Data-base:**` com a data de hoje;
+   - `**Jurisdição:**` só em `FORA_DA_JURISDICAO`, com o trecho do passo 3 entre aspas retas; nos outros resultados,
+     a linha sai do relatório;
    - `**Bases:**` — conte as 9 bases pelo `index.md` de cada uma: `<N> das 9 bases ainda não foram revisadas por
      você: <nomes, separados por vírgula>.`, ou `As 9 bases foram revisadas por você.` quando nenhuma está pendente;
    - `**Cobertura:**` com os números que batem com a tabela e os achados;
@@ -100,7 +115,7 @@ motivo: <1 frase>
 relatorio: <o saida: exatamente como veio> | —
 cobertura: <a linha **Cobertura:** do relatório> | —
 conferir: <o RESULTADO: do conferir --fase revisor> | —
-achado: A<n> | <AT-nnn|novo> | <divergente|incompleto> | <Corrigir|Confira antes de aceitar> | <ID[, ID…]>
+achado: A<n> | <AT-nnn|novo> | <veredito> | <correção|aprimoramento|recomendação> | <Corrigir|Confira antes de aceitar> | <ID[, ID…]>
 >>>
 ```
 
@@ -116,7 +131,8 @@ achado: A<n> | <AT-nnn|novo> | <divergente|incompleto> | <Corrigir|Confira antes
   um arquivo existente é escrita, e arquivo de rascunho dentro do projeto também: quem despacha compara o sha256 de
   cada arquivo antes e depois, e a revisão é descartada.
 - Fazer commit ou `git add`.
-- Rodar `instalar`, `fronteira`, `semente` ou `gabarito`: você só roda `funil` e `conferir --fase revisor`.
+- Rodar `instalar`, `fronteira`, `semente`, `gabarito`, `novidades`, `decidir`, `registrar` ou `aplicar`: você só roda `funil` e
+  `conferir --fase revisor`.
 - Perguntar qualquer coisa a alguém.
 - Citar regra fora do funil, ou norma, item ou artigo que não está no texto de uma regra do funil.
 - Gravar decisão diferente de `pendente`, ou escrever "aplicar todos" ou recomendação de aceite em lote.
