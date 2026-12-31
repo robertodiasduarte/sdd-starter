@@ -1,4 +1,4 @@
-# GENERATED pelo sdd-open v2.78.2 (commit 385184991df8) com scripts/gerar-starter.py — não edite aqui.
+# GENERATED pelo sdd-open v2.79.0 (commit 4bcb099e4db2) com scripts/gerar-starter.py — não edite aqui.
 2ea343c763d7df2ea9cd2f5e594276cadd4c1e87ad4c8bd625973f3c39081211  .gitattributes
 cfa88dd3d2fd2be52d6c6418cea1ffea2e0284b9667184935b849791fae5211d  .github/workflows/auto-release.yml
 78ad7cc8d954748ec624aef164a7b190275b3fb010d91d954b9f405fffff27e8  .github/workflows/ci.yml
@@ -32,7 +32,7 @@ acedcc10566a47ddebf1d07a654a663a65101d8d6aa72ec5c88bc0308962e640  skills/sdd-han
 2697da601e0a90814877b93dde45ee65849c27fa1250f085f194f03c7e998379  skills/sdd-iniciar-repo/GERADO.txt
 040212a1f4f8fc83675f1ca1960cad498eab842533a19d1f147ef35eb3846aaa  skills/sdd-investigar/GERADO.txt
 e2cdcddae0614e49482f460362a04a597dda81d33024ff8a083689f61c2eec60  skills/sdd-irpf-review/GERADO.txt
-24a9badd14afd5b316cb0834daa223c7534f927f009e20d3cd95384677b63d15  skills/sdd-kb/GERADO.txt
+1ed8c4045f1749a2959fa7f2d2cfc138ab4fd0482ee3180edce3512ecaf40dd2  skills/sdd-kb/GERADO.txt
 f06e8adea48f0bd50d4da267f8a965a708bc6c31a5ba7980f799537d198d8c97  skills/sdd-loop-builder/GERADO.txt
 623740a32895bc92d51ff2c9af2ade56a8ecc05804881a3aa5c5943797da5698  skills/sdd-nbc-review/GERADO.txt
 cf38c66715eeba1053249a824e1d3589f857a5c294688e454855dd2dca0b2a86  skills/sdd-new-session/GERADO.txt
@@ -79,4 +79,4 @@ d7a4b77fafeebfa11cfcc69a795830c57edebaeace987f1ec2940b246b12fb76  tests/fixtures
 c6e16d436d2cb03b7e1753f58c6d85040860e9ac16f58e56cbcb0c92316dc216  tests/fixtures/kb_good_codigo/kb_good_codigo/index.md
 c6890329b5bde23dfbc719b09cdb5671f7fe9d35975689237c964ed9a14007dc  tests/fixtures/kb_good_codigo/kb_good_codigo/patterns/conferir-antes-de-fechar.md
 c9421a3d9db7ca2560a8db0971b7131882f1bc14827742a3966d6fbf11c95c8c  tests/fixtures/kb_good_codigo/kb_good_codigo/quick-reference.md
-1d8b5b0982a0f9dd0b94b886841e78824b8e8c1213f2501e6f9d8af31e4011a3  tests/test_sdd_kb_normativo.py
+9f08e09f0ff2cce10c1478f32f2443683a519f6ed925655883989c12614dfbe3  tests/test_sdd_kb_normativo.py

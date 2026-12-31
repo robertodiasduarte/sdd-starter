@@ -5,7 +5,7 @@ compatibility: Requer python3 >= 3.9 (só stdlib) para o validador e bash >= 3.2
 license: MIT
 metadata:
   author: Roberto Dias Duarte
-  version: "2.5.0"
+  version: "2.6.0"
   updated: "2026-12"
   source: "https://github.com/robertodiasduarte/sdd-starter/releases/latest"
 ---
@@ -15,7 +15,7 @@ aqui: edite no sdd-open e gere de novo; o check-gerado.py do starter recusa a mu
 # SDD KB
 
 Na primeira resposta desta skill, informe a versão numa linha, uma vez só, antes do Status:
-`sdd-kb v2.5.0 · SDD Starter · dez/2026`
+`sdd-kb v2.6.0 · SDD Starter · dez/2026`
 
 ## Quick start
 
